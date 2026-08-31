@@ -1,5 +1,5 @@
 Welcome to the campus-wanshiwu wiki!
-I am lasy to write this.
+I am lazy to write this.
 Can you write this?
 
 
